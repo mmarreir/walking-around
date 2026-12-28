@@ -2,8 +2,8 @@
 
 Premium single-page landing page for a Portuguese motorcycle family group. Static, no backend, deployed on GitHub Pages.
 
-**Live:** https://marcelodefreitas.github.io/walking-around/
-**Repo:** https://github.com/MarcelodeFreitas/walking-around
+**Live:** https://mmarreir.github.io/walking-around/
+**Repo:** https://github.com/mmarreir/walking-around
 
 ## Stack
 
